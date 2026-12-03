@@ -4,7 +4,7 @@
 
 > A curated resource hub for personal AI agents: organized by practical scenarios with use cases, products, and research.
 
-**228 curated resources** (27 use cases) · Last curated: 2026-11-09.
+**229 curated resources** (27 use cases) · Last curated: 2026-12-03.
 
 The full collection is on this page. Jump to a scenario to see use cases first, then related tools and articles.
 
@@ -17,7 +17,7 @@ The full collection is on this page. Jump to a scenario to see use cases first, 
 | [Travel & Shopping](#travel-shopping) | 2 | 2 |
 | [Research & Learning](#research-learning) | 1 | 1 |
 | [Understanding Limits & Cautions](#limits-cautions) | 4 | 4 |
-| [Tools & Research Reference](#tools-reference) | — | 193 |
+| [Tools & Research Reference](#tools-reference) | — | 194 |
 
 Use cases distinguish author reports from official guides, products retain official context, and research records its reading scope. Check the original source for availability and account requirements.
 
@@ -207,7 +207,7 @@ Failure stories, practical limitations, and cautionary accounts that help set re
 
 <a id="tools-reference"></a>
 
-## Tools & Research Reference · 193
+## Tools & Research Reference · 194
 
 Personal agent platforms, open-source frameworks, engineering articles, research papers, and resource collections for builders and researchers.
 
@@ -297,7 +297,7 @@ Personal agent platforms, open-source frameworks, engineering articles, research
 
 <a id="projects"></a>
 
-### Open-source projects · 26
+### Open-source projects · 27
 
 <a id="projects-core"></a>
 
@@ -346,6 +346,10 @@ Personal agent platforms, open-source frameworks, engineering articles, research
 <a id="projects-rowboat"></a>
 
 - **[Rowboat](https://github.com/rowboatlabs/rowboat)** — Desktop personal assistant that connects a work knowledge graph with email, notes, browser tasks, and background agents. Useful for work-context and team-space ideas; shared spaces and model providers have separate data boundaries to consider. <sub>Project documentation</sub>
+
+<a id="projects-orkas"></a>
+
+- **[Orkas](https://github.com/Orkas-AI/Orkas)** — Local-first desktop workspace that coordinates specialized agents around project files and tasks. It offers a documented path from personal source notes to a checked brief or editable slides. Source builds use your own model provider or a compatible local endpoint. <sub>Project documentation</sub>
 
 <a id="projects-khoj"></a>
 
@@ -1177,6 +1181,8 @@ Text, abstract and media coverage follows the actual reading scope.
 - **QwenPaw (formerly CoPaw)** (2026-10-07): Personal assistant with Chinese workplace channels [Source 1](https://github.com/agentscope-ai/QwenPaw) · [Source 2](https://github.com/agentscope-ai/QwenPaw/blob/main/README.md) · [Source 3](https://github.com/agentscope-ai/CoPaw)
 
 - **Rowboat** (2026-10-07): Desktop work assistant and shared spaces [Source 1](https://github.com/rowboatlabs/rowboat) · [Source 2](https://github.com/rowboatlabs/rowboat/blob/main/README.md)
+
+- **Orkas** (2026-12-03): Reviewed the public MIT source README, packaged-versus-source requirements and documented personal document-to-deliverable workflow; no runtime reproduction [Source 1](https://github.com/Orkas-AI/Orkas) · [Source 2](https://github.com/Orkas-AI/Orkas/blob/737fd684ac385aede89d07434bf4c8a2c2ae0df1/README.md) · [Source 3](https://orkas.ai/use/chat-with-documents/?source=gh_cubxxw_practice)
 
 - **Khoj** (2026-10-07): Knowledge-focused personal AI and research automation [Source 1](https://github.com/khoj-ai/khoj) · [Source 2](https://github.com/khoj-ai/khoj/blob/master/README.md)
 

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-11-09",
+  "checked_on": "2026-12-03",
   "resources": [
     {
       "id": "products-today-ai",
@@ -469,6 +469,23 @@
       ],
       "section": "projects",
       "checked_on": "2026-10-07",
+      "scenario": "tools-reference"
+    },
+    {
+      "id": "projects-orkas",
+      "name": "Orkas",
+      "url": "https://github.com/Orkas-AI/Orkas",
+      "category": "core",
+      "en": "Local-first desktop workspace that coordinates specialized agents around project files and tasks. It offers a documented path from personal source notes to a checked brief or editable slides. Source builds use your own model provider or a compatible local endpoint.",
+      "zh": "本地优先的桌面工作台，围绕项目文件和任务协调专用 Agent。可以参考文档，将个人资料整理成可核对的简报或可编辑演示稿。源码版需使用自有模型服务商或兼容的本地端点。",
+      "scope": "Reviewed the public MIT source README, packaged-versus-source requirements and documented personal document-to-deliverable workflow; no runtime reproduction",
+      "evidence": "open-source",
+      "source_urls": [
+        "https://github.com/Orkas-AI/Orkas/blob/737fd684ac385aede89d07434bf4c8a2c2ae0df1/README.md",
+        "https://orkas.ai/use/chat-with-documents/?source=gh_cubxxw_practice"
+      ],
+      "section": "projects",
+      "checked_on": "2026-12-03",
       "scenario": "tools-reference"
     },
     {
