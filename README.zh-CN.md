@@ -4,7 +4,7 @@
 
 > 个人Agent资源聚合：按使用场景索引的用例、产品与研究材料。
 
-**228 条精选资源**（含 27 个用例） · 最近整理：2026-11-09。
+**229 条精选资源**（含 28 个用例） · 最近整理：2026-12-05。
 
 完整资源直接列在本页。按场景跳转，先看实际用例，再看相关工具与材料。
 
@@ -13,7 +13,7 @@
 | 场景 | 用例 | 全部 |
 |---|---|---|
 | [邮件与沟通工作流](#email-communication) | 7 | 12 |
-| [家庭与日常生活](#family-daily) | 13 | 16 |
+| [家庭与日常生活](#family-daily) | 14 | 17 |
 | [旅行与购物](#travel-shopping) | 2 | 2 |
 | [研究与学习](#research-learning) | 1 | 1 |
 | [了解限制与边界](#limits-cautions) | 4 | 4 |
@@ -81,11 +81,11 @@
 
 <a id="family-daily"></a>
 
-## 家庭与日常生活 · 16
+## 家庭与日常生活 · 17
 
 家庭协调、日常任务、提醒与关系管理的真实案例，以及面向日常生活的工具。
 
-### 用例 · 13
+### 用例 · 14
 
 <a id="use-cases-uc01"></a>
 
@@ -138,6 +138,10 @@
 <a id="use-cases-intent-introductions"></a>
 
 - **[基于意图而非共同好友进行介绍](https://x.com/HireyAI/status/2095678901234567890)** — Agent通过MCP连接的专业档案匹配人们的既定目标和需求来识别有价值的介绍，超越简单的共同好友发现。 <sub>作者自报</sub>
+
+<a id="use-cases-evechu-claude-spaces"></a>
+
+- **[用四个Claude Space搭个人系统（EveChu）](https://www.threads.com/@chuchuevie/post/Dgh_dD2GDPo)** — 非技术创作者公开四个Claude Space的完整搭建prompt：用真实收藏与本人帖子喂出的Threads工作台、自媒体排期表、口述录入的Personal OS任务管理器（自动选今日重点、Deadline预警）、投工作记录表。Prompt写死了状态规则：不许编造数据、看不清放待补、标完成是隐藏不是删除、增量同步不覆盖手改。324条收藏、5,800条帖子为作者自报；原帖所说查Gmail与日记滚动，未出现在公开的Personal OS prompt里。 <sub>实现记录</sub>
 
 ### 相关工具与材料 · 3
 
@@ -1111,6 +1115,8 @@
 - **减轻家庭精神负担：学校通知、孩子活动、共享日历** (2026-10-17): Reported family use case from community discussions; specific implementation varies. [来源 1](https://x.com/moltbot-life/status/2108456789012345678)
 
 - **基于意图而非共同好友进行介绍** (2026-10-17): Conceptual use case with early MCP implementations; match quality not evaluated. [来源 1](https://x.com/HireyAI/status/2095678901234567890)
+
+- **用四个Claude Space搭个人系统（EveChu）** (2026-12-05): 原帖全文；35条评论（含作者在评论区续发的第3、4个Space，该评论19赞为全帖最高）；Substack两篇全文含完整prompt（Threads工作台2026-11-29、Personal OS 2026-12-04）；排期管理与投工作记录两篇仅读到原帖与标题自述，未读全文；2026-12-05抓取时原帖668赞；文中数字均为作者自报，未独立复现；作者声明prompt免费供个人复刻、严禁商用，本条目只作介绍与链接，不转载prompt原文 [来源 1](https://www.threads.com/@chuchuevie/post/Dgh_dD2GDPo) · [来源 2](https://substack.com/@chuchuevie/note/p-227025509) · [来源 3](https://substack.com/@chuchuevie/note/p-227800867) · [来源 4](https://substack.com/@chuchuevie/note/p-227837798) · [来源 5](https://substack.com/@chuchuevie/note/p-227838736)
 
 ### 旅行与购物
 

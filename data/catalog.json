@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-11-09",
+  "checked_on": "2026-12-05",
   "resources": [
     {
       "id": "products-today-ai",
@@ -3798,6 +3798,27 @@
         "https://clonemyiphone.com/guides/ai-assistant-memory-and-personalization/"
       ],
       "scenario": "tools-reference"
+    },
+    {
+      "id": "use-cases-evechu-claude-spaces",
+      "name": "Four Muse Spaces as a personal OS (EveChu)",
+      "url": "https://www.threads.com/@chuchuevie/post/Dgh_dD2GDPo",
+      "category": "family-workflows",
+      "en": "A non-technical creator publishes the full build prompts for four Muse Spaces: a Threads workbench fed by her real saved and posted items, a content-publishing calendar, a voice-dictated Personal OS task manager with automatic top-3 focus and deadline alerts, and a job-application tracker. The prompts encode hard state rules: never fabricate data, unclear items go to a pending folder, marking done hides rather than deletes, and incremental sync never overwrites manual edits. Counts (324 saved posts, 5,800 own posts) are the author's own; the Gmail checks and diary roll-over described in the post do not appear in the published Personal OS prompt.",
+      "zh": "非技术创作者公开四个Claude Space的完整搭建prompt：用真实收藏与本人帖子喂出的Threads工作台、自媒体排期表、口述录入的Personal OS任务管理器（自动选今日重点、Deadline预警）、投工作记录表。Prompt写死了状态规则：不许编造数据、看不清放待补、标完成是隐藏不是删除、增量同步不覆盖手改。324条收藏、5,800条帖子为作者自报；原帖所说查Gmail与日记滚动，未出现在公开的Personal OS prompt里。",
+      "scope": "原帖全文；35条评论（含作者在评论区续发的第3、4个Space，该评论19赞为全帖最高）；Substack两篇全文含完整prompt（Threads工作台2026-11-29、Personal OS 2026-12-04）；排期管理与投工作记录两篇仅读到原帖与标题自述，未读全文；2026-12-05抓取时原帖668赞；文中数字均为作者自报，未独立复现；作者声明prompt免费供个人复刻、严禁商用，本条目只作介绍与链接，不转载prompt原文",
+      "evidence": "implementation-account",
+      "source_urls": [
+        "https://www.threads.com/@chuchuevie/post/Dgh_dD2GDPo",
+        "https://substack.com/@chuchuevie/note/p-227025509",
+        "https://substack.com/@chuchuevie/note/p-227800867",
+        "https://substack.com/@chuchuevie/note/p-227837798",
+        "https://substack.com/@chuchuevie/note/p-227838736"
+      ],
+      "section": "use-cases",
+      "checked_on": "2026-12-05",
+      "name_zh": "用四个Claude Space搭个人系统（EveChu）",
+      "scenario": "family-daily"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 > A curated resource hub for personal AI agents: organized by practical scenarios with use cases, products, and research.
 
-**228 curated resources** (27 use cases) · Last curated: 2026-11-09.
+**229 curated resources** (28 use cases) · Last curated: 2026-12-05.
 
 The full collection is on this page. Jump to a scenario to see use cases first, then related tools and articles.
 
@@ -13,7 +13,7 @@ The full collection is on this page. Jump to a scenario to see use cases first, 
 | Scenario | Use Cases | Total |
 |---|---|---|
 | [Email & Communication Workflows](#email-communication) | 7 | 12 |
-| [Family & Daily Life](#family-daily) | 13 | 16 |
+| [Family & Daily Life](#family-daily) | 14 | 17 |
 | [Travel & Shopping](#travel-shopping) | 2 | 2 |
 | [Research & Learning](#research-learning) | 1 | 1 |
 | [Understanding Limits & Cautions](#limits-cautions) | 4 | 4 |
@@ -81,11 +81,11 @@ Practical use cases for email triage, calendar management, and communication wor
 
 <a id="family-daily"></a>
 
-## Family & Daily Life · 16
+## Family & Daily Life · 17
 
 Real-world accounts of family coordination, household tasks, reminders, and relationship management, with tools designed for everyday life.
 
-### Use Cases · 13
+### Use Cases · 14
 
 <a id="use-cases-uc01"></a>
 
@@ -138,6 +138,10 @@ Real-world accounts of family coordination, household tasks, reminders, and rela
 <a id="use-cases-intent-introductions"></a>
 
 - **[Make introductions based on intent, not just mutual connections](https://x.com/HireyAI/status/2095678901234567890)** — Agent identifies valuable introductions by matching people's stated goals and needs through MCP-connected professional profiles, going beyond simple mutual friend discovery. <sub>Author report</sub>
+
+<a id="use-cases-evechu-claude-spaces"></a>
+
+- **[Four Muse Spaces as a personal OS (EveChu)](https://www.threads.com/@chuchuevie/post/Dgh_dD2GDPo)** — A non-technical creator publishes the full build prompts for four Muse Spaces: a Threads workbench fed by her real saved and posted items, a content-publishing calendar, a voice-dictated Personal OS task manager with automatic top-3 focus and deadline alerts, and a job-application tracker. The prompts encode hard state rules: never fabricate data, unclear items go to a pending folder, marking done hides rather than deletes, and incremental sync never overwrites manual edits. Counts (324 saved posts, 5,800 own posts) are the author's own; the Gmail checks and diary roll-over described in the post do not appear in the published Personal OS prompt. <sub>Implementation account</sub>
 
 ### Related Tools & Articles · 3
 
@@ -1111,6 +1115,8 @@ Text, abstract and media coverage follows the actual reading scope.
 - **Reduce family mental load: school notices, activities, shared calendar** (2026-10-17): Reported family use case from community discussions; specific implementation varies. [Source 1](https://x.com/moltbot-life/status/2108456789012345678)
 
 - **Make introductions based on intent, not just mutual connections** (2026-10-17): Conceptual use case with early MCP implementations; match quality not evaluated. [Source 1](https://x.com/HireyAI/status/2095678901234567890)
+
+- **Four Muse Spaces as a personal OS (EveChu)** (2026-12-05): 原帖全文；35条评论（含作者在评论区续发的第3、4个Space，该评论19赞为全帖最高）；Substack两篇全文含完整prompt（Threads工作台2026-11-29、Personal OS 2026-12-04）；排期管理与投工作记录两篇仅读到原帖与标题自述，未读全文；2026-12-05抓取时原帖668赞；文中数字均为作者自报，未独立复现；作者声明prompt免费供个人复刻、严禁商用，本条目只作介绍与链接，不转载prompt原文 [Source 1](https://www.threads.com/@chuchuevie/post/Dgh_dD2GDPo) · [Source 2](https://substack.com/@chuchuevie/note/p-227025509) · [Source 3](https://substack.com/@chuchuevie/note/p-227800867) · [Source 4](https://substack.com/@chuchuevie/note/p-227837798) · [Source 5](https://substack.com/@chuchuevie/note/p-227838736)
 
 ### Travel & Shopping
 
