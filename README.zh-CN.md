@@ -4,7 +4,7 @@
 
 > 个人Agent资源聚合：按使用场景索引的用例、产品与研究材料。
 
-**230 条精选资源**（含 29 个用例） · 最近整理：2026-12-15。
+**231 条精选资源**（含 29 个用例） · 最近整理：2026-12-15。
 
 完整资源直接列在本页。按场景跳转，先看实际用例，再看相关工具与材料。
 
@@ -17,7 +17,7 @@
 | [旅行与购物](#travel-shopping) | 2 | 2 |
 | [研究与学习](#research-learning) | 2 | 2 |
 | [了解限制与边界](#limits-cautions) | 4 | 4 |
-| [工具与研究参考](#tools-reference) | — | 193 |
+| [工具与研究参考](#tools-reference) | — | 194 |
 
 用例区分作者自报和官方玩法，产品保留官方说明，研究注明读取范围。可用地区与接入条件以原站为准。
 
@@ -269,7 +269,7 @@
 
 <a id="tools-reference"></a>
 
-## 工具与研究参考 · 193
+## 工具与研究参考 · 194
 
 个人Agent平台、开源框架、工程文章、研究论文与资源集合，面向构建者与研究人员。
 
@@ -359,7 +359,7 @@
 
 <a id="projects"></a>
 
-### 开源项目 · 26
+### 开源项目 · 27
 
 <a id="projects-core"></a>
 
@@ -408,6 +408,10 @@
 <a id="projects-rowboat"></a>
 
 - **[Rowboat](https://github.com/rowboatlabs/rowboat)** — 桌面个人助手，用工作知识图谱连接邮件、笔记、浏览器任务和后台 Agent，适合探索如何利用工作上下文及团队空间。共享空间与模型服务的数据边界需要分别了解。 <sub>项目文档</sub>
+
+<a id="projects-orkas"></a>
+
+- **[Orkas](https://github.com/Orkas-AI/Orkas)** — 本地优先的桌面应用，围绕项目文件和任务协调多个 Agent。官方示例中，OfficeWorker 标出员工手册的引用页码和不同版本间的冲突，PptMaker 再把核对过的条款做成可编辑的入职培训幻灯片。源码版需自行接入模型服务或兼容的本地端点。 <sub>项目文档</sub>
 
 <a id="projects-khoj"></a>
 
@@ -1243,6 +1247,8 @@
 - **QwenPaw (formerly CoPaw)** (2026-10-07): Personal assistant with Chinese workplace channels [来源 1](https://github.com/agentscope-ai/QwenPaw) · [来源 2](https://github.com/agentscope-ai/QwenPaw/blob/main/README.md) · [来源 3](https://github.com/agentscope-ai/CoPaw)
 
 - **Rowboat** (2026-10-07): Desktop work assistant and shared spaces [来源 1](https://github.com/rowboatlabs/rowboat) · [来源 2](https://github.com/rowboatlabs/rowboat/blob/main/README.md)
+
+- **Orkas** (2026-12-15): Submitted on behalf of Orkas. Reviewed the project README, source build requirements and official document workflow. No independent runtime test. [来源 1](https://github.com/Orkas-AI/Orkas) · [来源 2](https://github.com/Orkas-AI/Orkas/blob/737fd684ac385aede89d07434bf4c8a2c2ae0df1/README.md) · [来源 3](https://orkas.ai/use/chat-with-documents/)
 
 - **Khoj** (2026-10-07): Knowledge-focused personal AI and research automation [来源 1](https://github.com/khoj-ai/khoj) · [来源 2](https://github.com/khoj-ai/khoj/blob/master/README.md)
 

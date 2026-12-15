@@ -472,6 +472,23 @@
       "scenario": "tools-reference"
     },
     {
+      "id": "projects-orkas",
+      "name": "Orkas",
+      "url": "https://github.com/Orkas-AI/Orkas",
+      "category": "core",
+      "en": "Local-first desktop app that coordinates agents around project files and tasks. In the official example, OfficeWorker cites handbook pages and flags conflicting versions. PptMaker then turns the verified policy into editable onboarding slides. Source builds require your own model provider or a compatible local endpoint.",
+      "zh": "本地优先的桌面应用，围绕项目文件和任务协调多个 Agent。官方示例中，OfficeWorker 标出员工手册的引用页码和不同版本间的冲突，PptMaker 再把核对过的条款做成可编辑的入职培训幻灯片。源码版需自行接入模型服务或兼容的本地端点。",
+      "scope": "Submitted on behalf of Orkas. Reviewed the project README, source build requirements and official document workflow. No independent runtime test.",
+      "evidence": "open-source",
+      "source_urls": [
+        "https://github.com/Orkas-AI/Orkas/blob/737fd684ac385aede89d07434bf4c8a2c2ae0df1/README.md",
+        "https://orkas.ai/use/chat-with-documents/"
+      ],
+      "section": "projects",
+      "checked_on": "2026-12-15",
+      "scenario": "tools-reference"
+    },
+    {
       "id": "projects-khoj",
       "name": "Khoj",
       "url": "https://github.com/khoj-ai/khoj",
