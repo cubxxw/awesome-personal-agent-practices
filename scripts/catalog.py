@@ -120,6 +120,14 @@ def load():
         for k in ('name', 'en', 'zh', 'scope'):
             assert isinstance(r[k], str) and r[k].strip() and '\n' not in r[k], (r['id'],k)
             assert len(r['en']) <= 700 and len(r['zh']) <= 450, r['id']
+        # Optional verbatim prompt shared by the case author for replication.
+        # Rendered folded under the visible bullet; attribution stays in scope.
+        if 'prompt_zh' in r or 'prompt_en' in r:
+            assert isinstance(r.get('prompt_zh'), str) and r['prompt_zh'].strip(), r['id']
+            assert '```' not in r['prompt_zh'], r['id']
+            if 'prompt_en' in r:
+                assert isinstance(r['prompt_en'], str) and r['prompt_en'].strip(), r['id']
+                assert '```' not in r['prompt_en'], r['id']
         date.fromisoformat(r['checked_on'])
         safe_url(r['url'])
         for u in r['source_urls']: safe_url(u)
@@ -127,6 +135,16 @@ def load():
 
 def resource_name(resource, lang):
     return resource.get('name_zh', resource['name']) if lang == 'zh' else resource['name']
+
+
+def prompt_lines(resource, lang):
+    """Folded verbatim prompt under a case bullet, when the author shared one."""
+    n = 1 if lang == 'zh' else 0
+    prompt = resource.get('prompt_zh') if n else resource.get('prompt_en', resource.get('prompt_zh'))
+    if not prompt:
+        return []
+    summary = '作者公开的完整指令（点击展开）' if n else 'Full prompt shared by the author (expand)'
+    return ['<details>', f'<summary>{summary}</summary>', '', '```text', prompt.rstrip(), '```', '', '</details>', '']
 
 
 def catalog_scenario(scenario, items, lang):
@@ -145,6 +163,7 @@ def catalog_scenario(scenario, items, lang):
         for r in use_cases:
             lines += [f'<a id="{r["id"]}"></a>', '',
                       f'- **[{resource_name(r, lang)}]({r["url"]})** — {r[lang]} <sub>{EVIDENCE[r["evidence"]][n]}</sub>', '']
+            lines += prompt_lines(r, lang)
     
     # Show related tools and articles
     if others:

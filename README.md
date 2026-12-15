@@ -4,7 +4,7 @@
 
 > A curated resource hub for personal AI agents: organized by practical scenarios with use cases, products, and research.
 
-**229 curated resources** (28 use cases) · Last curated: 2026-12-05.
+**230 curated resources** (29 use cases) · Last curated: 2026-12-15.
 
 The full collection is on this page. Jump to a scenario to see use cases first, then related tools and articles.
 
@@ -15,7 +15,7 @@ The full collection is on this page. Jump to a scenario to see use cases first, 
 | [Email & Communication Workflows](#email-communication) | 7 | 12 |
 | [Family & Daily Life](#family-daily) | 14 | 17 |
 | [Travel & Shopping](#travel-shopping) | 2 | 2 |
-| [Research & Learning](#research-learning) | 1 | 1 |
+| [Research & Learning](#research-learning) | 2 | 2 |
 | [Understanding Limits & Cautions](#limits-cautions) | 4 | 4 |
 | [Tools & Research Reference](#tools-reference) | — | 193 |
 
@@ -175,15 +175,73 @@ Travel planning and shopping assistance use cases, including itinerary generatio
 
 <a id="research-learning"></a>
 
-## Research & Learning · 1
+## Research & Learning · 2
 
 Learning and study workflows with AI assistants, including knowledge recall and content synthesis.
 
-### Use Cases · 1
+### Use Cases · 2
 
 <a id="use-cases-uc09"></a>
 
 - **[OpenClaw study recall from an Obsidian vault](https://sajalsharma.com/posts/openclaw-experiments/)** — Sajal Sharma reports a twice-weekly cron that quizzes him from the articles and courses logged in Obsidian. His one-week account also explains separate accounts, sender allowlisting and duplicate-email fixes; learning gains are not measured. <sub>Author report</sub>
+
+<a id="use-cases-zhaojunchen-media-space"></a>
+
+- **[One prompt merges four rating platforms into a private media space (Eric, @_zhaojunchen)](https://www.threads.com/@_zhaojunchen/post/Dg7a3RPDWFb)** — A Threads user had Muse merge his Douban, Letterboxd, Goodreads and Rate Your Music marks into one private Book-Film-Music Space (377 want-to-watch films in the screenshots), with per-title pages aggregating four sites' scores plus trending and For-you rows. The reusable core is the generation prompt he published in the comments: sign in yourself (the agent never asks for passwords), prefer official exports, dedupe works while keeping each platform's original rating and review, normalize to 10 points with a named tie-breaker, manual edits always win over syncs, label substitute sources, never cache failures as no-data, and treat same-named versions as separate entries. Prompt folded below. <sub>Implementation account</sub>
+
+<details>
+<summary>Full prompt shared by the author (expand)</summary>
+
+```text
+Book-Film-Music Space — AI generation prompt
+Copy the whole block below to your Muse (or another AI assistant) and it will generate an identical private Book-Film-Music Space for you. Replace the account parts with your own.
+---
+I want to create a private "Book-Film-Music Space". Please read all of my tracking data from four platforms — Douban, Letterboxd, Goodreads, and Rate Your Music (ratings, short reviews, want to watch/read/listen, currently watching/reading/listening, watched/read/listened) — and integrate it into one space. Requirements follow; do all of them, not just part; when done, notify me once, and report how many items you actually read from each platform, how many duplicates you merged, and what you could not read. Be honest about anything unreadable; do not present a partial result as complete.
+1. Sign-in and data reading
+1.1 Open each platform's sign-in page one by one; I sign in myself — do not ask for my password or verification codes. After I have signed in everywhere, organize the data platform by platform, and do not close the windows I opened in between.
+1.2 Use official exports where they exist (e.g. Letterboxd's Export your data, Goodreads' Export Library); otherwise read page by page. While reading, verify totals, date continuity, and first/last items to prevent missed or misread entries.
+1.3 A work tracked on multiple platforms keeps only one entry; each platform's original rating, short review, and tracking date stay inside the entry and never overwrite each other.
+1.4 Everything on a 10-point scale with a minimum unit of 1 point: Douban/Goodreads whole 5-star ratings ×2, Letterboxd/Rate Your Music half-stars ×2. When Douban and Letterboxd disagree on a film, Letterboxd wins (because Douban has no half-stars); for music, Rate Your Music wins.
+1.5 Ratings, short reviews, statuses, and tags I later change inside the space are manual edits; no later sync or import may overwrite them, and deleted marks must not be resurrected by re-import.
+2. Overall structure
+2.1 The default view is a recommendation home; the personal library lives under "Profile". The bottom bar is icons only (home/search/profile) with a Dynamic Island-style sliding capsule for the selected tab; the search page has no back button and keeps the bottom icon bar.
+2.2 The recommendation home starts with a Google-style oval search bar. Below are three sections — Film & TV, Music, Books — each with "Trending" (updated weekly) and "For you" (updated daily, generated from directors/artists/authors I rated highly), in Letterboxd-style horizontal poster rows with equal-width, equal-height posters (2:3 for film and books, square for music). Keep only the small "updated daily/weekly" text; no source explanations or other small print, and no duplicate category+date bars.
+2.3 Film & TV trending mixes Letterboxd's Popular this week with IMDb's popular TV, interleaved with rank badges. Music trending uses Rate Your Music; if it cannot be read, label Pitchfork Best New Albums as the substitute — do not pass it off as RYM. Book trending uses Goodreads' most-read this week. Label substitute sources honestly.
+2.4 Style: Apple Liquid Glass (translucency, background blur, highlight edges) on an off-white background, clean and good-looking. Category labels carry no numbers; the selected one scales up and bolds, unselected ones shrink and grey out. Page transitions are a light fade-in with a slight upward shift and scale; taps must not darken anything or dim locally, and nothing may jump abruptly.
+3. Personal library
+3.1 Switch between Film & TV / Music / Books. In the status filter (All / Want / Watching / Finished, etc.) the selected item expands and enlarges while unselected items' spacing collapses, with Dynamic Island-style smooth transitions. Status labels carry no numbers; the total sits as small grey text at the top-left of the poster area (e.g. "1,406 titles") and changes with the filter.
+3.2 List and poster-wall views are switchable. Posters are Letterboxd-style vertical official posters (2:3); books use original covers; music uses square album art. No stills.
+3.3 Each item shows: the aggregate rating first, one normal-sized star plus score (★8.9, no hearts; star shape and color match my rating); my rating as smaller five stars (10-point ÷2, so 9 points = 4.5 stars, with clean half-stars), preceded by date and status, with the short review directly under the rating, all inside a compact Douban-style box. The release year follows the title in small grey text; fill in missing years when they can be verified.
+3.4 Scrolling down smoothly retracts the whole top status block to free the view; scrolling up or returning to the top expands it.
+3.5 The "Recently marked" panel at top-right holds sorting and an aggregate-rating range slider (it filters the aggregate rating, not mine); do not put the slider directly on the home page. While a filter is active, the entry shows the current range.
+3.6 Every day, silently backfill missing aggregate ratings, years, and aliases in batches in the background; never show "backfilling" or similar notices on the page.
+4. Entry detail page
+4.1 Douban-style layout: poster at a standard 2:3 without stretching, compact info under the title, category tags right below, and the Want/Watching/Watched buttons in one row (current status highlighted).
+4.2 Order: the whole ratings block (aggregate ★, my-record box, per-site rating boxes) above the synopsis, the people portrait row below the synopsis, awards after that. No "platform records" section.
+4.3 Per-site ratings: film aggregates Douban/Letterboxd/IMDb/Rotten Tomatoes; books aggregate Douban/Goodreads; music aggregates Douban/Rate Your Music/Pitchfork. Convert uniformly to the 10-point scale and show the original score and rater count. Show "no data" when nothing is found; on fetch failure show "query failed · retry" and retry automatically — never cache a failure as no data.
+4.4 Synopses (plot/content/album intro) can use Douban's text; truncate long ones with an expand control. If none is found, show nothing — do not fabricate.
+4.5 Awards show only the two most important by default (film: the three major festivals such as Cannes first, then the Oscars; books: Booker/Nobel tier; music: Grammys), with a "view all awards" button to expand. If no verifiable awards exist, omit the block entirely — do not fabricate.
+4.6 People's names in their original form (English/French etc. as-is); very famous names may put Chinese first followed by the original (e.g. 戈达尔 Jean-Luc Godard). Type sizes must have hierarchy; not everything except the title in grey.
+4.7 Book and music details have no portrait row; put clickable author/artist names under the title that open the person's entry, with photos on the person entry.
+5. Marking
+5.1 Tapping a Want/Watching/Watched button, or my-record box, opens the same marking sheet; no duplicate "edit record" bar.
+5.2 The marking sheet references NeoDB's layout (layout only — do not copy its username/avatar; I have neither): dark glass sheet, round × at top-left, round trash can at top-right; small poster + title; a green "Add to Watched" dropdown (Want/Watching/Watched/Dropped, likewise for books and music); rating row with "9 of 10" on the left and large orange five-star half-star picking on the right; a Tags input; a borderless short-review area; a green round ↑ at the bottom to save, × to cancel without saving.
+5.3 When the marking sheet opens, my original short review is prefilled and directly editable; transferred reviews carry no platform attribution.
+5.4 The trash can must really delete the mark: confirm first, then clear status/rating/review/tags entirely; the three status buttons on the detail page return to unselected, the "marked" badges in search and lists disappear in sync, and the work can be marked again afterwards.
+6. Search and people
+6.1 One search bar searches everything; no category search entries. Live suggestions while typing (results as you type, no need to confirm), with a scrollable suggestion panel; recent searches that can be re-run, individually deleted, or cleared. No explanatory text.
+6.2 Each work in suggestions and results shows one star plus the aggregate score (★8.8 — the aggregate, not mine), keeps the "marked" badge, and marked items also show film/series type and director. If no aggregate is found, show "no rating yet" — never borrow a same-named work's score.
+6.3 The results page starts with All / Film & TV / Music / Books / People filters with counts; tapping filters.
+6.4 Support Chinese, English, and original-language search (a French original title finds the film; an English name finds a Spanish-language film). Store Chinese + English + original names per entry; never mix up same-named works.
+6.5 Searching a director/actor/author/singer opens a person entry; tapping a portrait or author name on a detail page opens the same person page. Every person (directors, actors, authors, singers, etc.) has: a real photo, Chinese name in large type on one line, original name on one line, birth–death dates complete on their own line, role on one line, and a biography with normal wrapping that can expand. Main works are ranked by a combination of rater counts and scores across platforms (many raters and high score first), each showing its ★ aggregate, with marked works flagged, expandable to all.
+7. Data accuracy (most important)
+7.1 Same-named different versions (remakes, different eras, film vs series) are separate entries: searching "Pride and Prejudice" must list the 1940, 1995, 2005, 2026 etc. versions side by side, each with its own poster, year, director, and type, and opening one shows that version's data. This applies to all same-named multi-version works, not just the example.
+7.2 Ratings, posters, years, synopses, cast/crew, and awards must never be borrowed from a same-named different work or version: match strictly by year, type (a series season ≠ a film), and director/author/artist. Better to show no data than a wrong score. The same album appears only once, never duplicated.
+7.3 Anything not found or not fully read is labeled unknown honestly; do not fabricate, and do not write unknown as 0.
+7.4 When I point out one error as an example, it means: self-check every problem of that class and report what you checked — do not fix only the one I named.
+```
+
+</details>
 
 <a id="limits-cautions"></a>
 
@@ -1127,6 +1185,8 @@ Text, abstract and media coverage follows the actual reading scope.
 ### Research & Learning
 
 - **OpenClaw study recall from an Obsidian vault** (2026-10-07): 2026-02-16；主文全文，重点Studying与技术失败；图片未读，未来看房功能为计划。 [Source 1](https://sajalsharma.com/posts/openclaw-experiments/)
+
+- **One prompt merges four rating platforms into a private media space (Eric, @_zhaojunchen)** (2026-12-15): 原帖 4 张轮播截图与作者评论「指令🤓」7 张指令截图全文转录（截图重叠处去重，边缘截断处以相邻图补全）；2026-12-15 抓取时原帖 593 赞；作者在指令开头公开邀请复制（「把下面整段复制给你的 Muse…它就会照着生成一个一样的私人书影音空间」），本条目按该邀请转载指令全文并署名链接，英文为逐段对应翻译；377 部想看、9.0 总评分等为截图所见，作者自报，未独立复现；原帖未说明各平台实际读到的条数与合并数 [Source 1](https://www.threads.com/@_zhaojunchen/post/Dg7a3RPDWFb) · [Source 2](https://www.threads.net/t/Dg7e584DQIS)
 
 ### Understanding Limits & Cautions
 
