@@ -4,7 +4,7 @@
 
 > A curated resource hub for personal AI agents: organized by practical scenarios with use cases, products, and research.
 
-**231 curated resources** (29 use cases) · Last curated: 2026-12-15.
+**232 curated resources** (29 use cases) · Last curated: 2026-12-20.
 
 The full collection is on this page. Jump to a scenario to see use cases first, then related tools and articles.
 
@@ -17,7 +17,7 @@ The full collection is on this page. Jump to a scenario to see use cases first, 
 | [Travel & Shopping](#travel-shopping) | 2 | 2 |
 | [Research & Learning](#research-learning) | 2 | 2 |
 | [Understanding Limits & Cautions](#limits-cautions) | 4 | 4 |
-| [Tools & Research Reference](#tools-reference) | — | 194 |
+| [Tools & Research Reference](#tools-reference) | — | 195 |
 
 Use cases distinguish author reports from official guides, products retain official context, and research records its reading scope. Check the original source for availability and account requirements.
 
@@ -269,7 +269,7 @@ Failure stories, practical limitations, and cautionary accounts that help set re
 
 <a id="tools-reference"></a>
 
-## Tools & Research Reference · 194
+## Tools & Research Reference · 195
 
 Personal agent platforms, open-source frameworks, engineering articles, research papers, and resource collections for builders and researchers.
 
@@ -359,7 +359,7 @@ Personal agent platforms, open-source frameworks, engineering articles, research
 
 <a id="projects"></a>
 
-### Open-source projects · 27
+### Open-source projects · 28
 
 <a id="projects-core"></a>
 
@@ -416,6 +416,10 @@ Personal agent platforms, open-source frameworks, engineering articles, research
 <a id="projects-khoj"></a>
 
 - **[Khoj](https://github.com/khoj-ai/khoj)** — Self-hostable personal AI for querying documents and the web, creating custom agents, and delivering recurring research or notifications. A useful entry point for a knowledge-focused assistant; document answers alone do not establish reliable external actions. <sub>Project documentation</sub>
+
+<a id="projects-siming"></a>
+
+- **[Siming (司命)](https://github.com/kouyichi/siming)** — Local-first personal agent daemon and cross-agent task continuity OS built on Python 3.12 and SQLite (WAL). Coordinates conditional deferrals across coding agents (Claude Code, Codex, OpenCode, Hermes) via typed read-only probes and isolated git worktrees, with night-owl attention governance, deterministic code-gated A2 approval cards, and a localhost-only web Control Tower. Optional vertical modules (email/ledger, home automation, iPhone Shortcuts relay) require per-user configuration and bring-your-own models. <sub>Project documentation</sub>
 
 <a id="projects-component"></a>
 
@@ -1251,6 +1255,8 @@ Text, abstract and media coverage follows the actual reading scope.
 - **Orkas** (2026-12-15): Submitted on behalf of Orkas. Reviewed the project README, source build requirements and official document workflow. No independent runtime test. [Source 1](https://github.com/Orkas-AI/Orkas) · [Source 2](https://github.com/Orkas-AI/Orkas/blob/737fd684ac385aede89d07434bf4c8a2c2ae0df1/README.md) · [Source 3](https://orkas.ai/use/chat-with-documents/)
 
 - **Khoj** (2026-10-07): Knowledge-focused personal AI and research automation [Source 1](https://github.com/khoj-ai/khoj) · [Source 2](https://github.com/khoj-ai/khoj/blob/master/README.md)
+
+- **Siming (司命)** (2026-12-20): Submitted by the author. Reviewed bilingual README, architecture docs, 58-module directory, and offline sandbox test suite. [Source 1](https://github.com/kouyichi/siming) · [Source 2](https://github.com/kouyichi/siming/blob/53a450acdca280afa7f2a5bebb59294037c36c96/README.en.md) · [Source 3](https://github.com/kouyichi/siming/blob/53a450acdca280afa7f2a5bebb59294037c36c96/docs/ARCHITECTURE.md)
 
 - **Mem0** (2026-10-07): Assistant memory component [Source 1](https://github.com/mem0ai/mem0) · [Source 2](https://github.com/mem0ai/mem0/blob/main/README.md)
 
