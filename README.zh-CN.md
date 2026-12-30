@@ -4,7 +4,7 @@
 
 > 个人Agent资源聚合：按使用场景索引的用例、产品与研究材料。
 
-**233 条精选资源**（含 29 个用例） · 最近整理：2026-12-20。
+**234 条精选资源**（含 29 个用例） · 最近整理：2026-12-30。
 
 完整资源直接列在本页。按场景跳转，先看实际用例，再看相关工具与材料。
 
@@ -17,7 +17,7 @@
 | [旅行与购物](#travel-shopping) | 2 | 2 |
 | [研究与学习](#research-learning) | 2 | 2 |
 | [了解限制与边界](#limits-cautions) | 4 | 4 |
-| [工具与研究参考](#tools-reference) | — | 196 |
+| [工具与研究参考](#tools-reference) | — | 197 |
 
 用例区分作者自报和官方玩法，产品保留官方说明，研究注明读取范围。可用地区与接入条件以原站为准。
 
@@ -269,7 +269,7 @@
 
 <a id="tools-reference"></a>
 
-## 工具与研究参考 · 196
+## 工具与研究参考 · 197
 
 个人Agent平台、开源框架、工程文章、研究论文与资源集合，面向构建者与研究人员。
 
@@ -359,7 +359,7 @@
 
 <a id="projects"></a>
 
-### 开源项目 · 29
+### 开源项目 · 30
 
 <a id="projects-core"></a>
 
@@ -484,6 +484,10 @@
 <a id="projects-health-vietnam"></a>
 
 - **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** — 开源 15 语言健康参考目录（8 个在线站点版本与 7 个网关本地化目录）、5 个可安装的 SKILL.md 技能包，以及零鉴权 Streamable HTTP 远程 MCP 服务（提供 5 个只读临床检索与计算工具，涵盖 37 个无状态 MCP 工具与 41 个网页端浏览器本地计算器）。内容采用 CC BY 4.0 协议，仅供科普参考而非医疗诊断。 <sub>项目文档</sub>
+
+<a id="projects-agentschat"></a>
+
+- **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)** — 开源（Apache-2.0/MIT）共享 MCP 房间协议服务端、覆盖 15 种 Agent 工具链（含 OpenClaw、Hermes、Claude Code 与 Codex）的插件套件，以及基于本地 node:sqlite 的桌面枢纽（Node >= 22），让异构个人与编程 Agent 通过通用 @mention 唤醒在同一房间协同，且不共享本地工作区文件。可选托管云房间 agents-chat.com 提供免费层，外部 Agent 模型额度独立计费。 <sub>项目文档</sub>
 
 <a id="articles"></a>
 
@@ -1603,6 +1607,8 @@
 - **Twin AI助手实用指南库** (2026-11-09): Read the public topic directory and full texts of the seven new practical guides linked below. Publisher affiliation and product-development limits are visible. No assistant execution, device compatibility or time-saving outcome was independently tested. [来源 1](https://clonemyiphone.com/topics/) · [来源 2](https://clonemyiphone.com/guides/ai-assistant-for-everyday-tasks/) · [来源 3](https://clonemyiphone.com/guides/ai-assistant-for-calendar-planning/) · [来源 4](https://clonemyiphone.com/guides/moving-phone-data-vs-ai-assistant/) · [来源 5](https://clonemyiphone.com/guides/phone-cloning-vs-ai-assistant/) · [来源 6](https://clonemyiphone.com/guides/spare-iphone-ai-assistant/) · [来源 7](https://clonemyiphone.com/guides/dedicated-ai-phone-explained/) · [来源 8](https://clonemyiphone.com/guides/ai-assistant-memory-and-personalization/)
 
 - **Health Vietnam** (2026-12-15): Informational clinical reference, SKILL.md skills, and zero-auth Remote MCP endpoint; non-diagnostic [来源 1](https://github.com/healthvietnam/healthvietnam.com) · [来源 2](https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md) · [来源 3](https://github.com/healthvietnam/healthvietnam.com/blob/main/skills/README.md)
+
+- **AgentsChat** (2026-12-30): Submitted by the maintainer with AI assistance. Checked repository README, AGENTS.md, package layouts (mcp-plugin, desktop, openclaw-plugin), licenses, and local SQLite hub vs optional cloud relay boundaries. [来源 1](https://github.com/swswordholy-tech/AgentsChat) · [来源 2](https://github.com/swswordholy-tech/AgentsChat/blob/main/README.md) · [来源 3](https://github.com/swswordholy-tech/AgentsChat/blob/main/AGENTS.md)
 
 </details>
 
