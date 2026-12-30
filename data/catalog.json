@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-12-15",
+  "checked_on": "2026-12-20",
   "resources": [
     {
       "id": "products-today-ai",
@@ -502,6 +502,23 @@
       ],
       "section": "projects",
       "checked_on": "2026-10-07",
+      "scenario": "tools-reference"
+    },
+    {
+      "id": "projects-siming",
+      "name": "Siming (司命)",
+      "url": "https://github.com/kouyichi/siming",
+      "category": "core",
+      "en": "Local-first personal agent daemon and cross-agent task continuity OS built on Python 3.12 and SQLite (WAL). Coordinates conditional deferrals across coding agents (Claude Code, Codex, OpenCode, Hermes) via typed read-only probes and isolated git worktrees, with night-owl attention governance, deterministic code-gated A2 approval cards, and a localhost-only web Control Tower. Optional vertical modules (email/ledger, home automation, iPhone Shortcuts relay) require per-user configuration and bring-your-own models.",
+      "zh": "基于 Python 3.12 与 SQLite (WAL) 的本地优先个人助理后台与跨 Agent 任务续接系统。通过类型化只读探针与隔离 git worktree 在编码 Agent（Claude Code、Codex、OpenCode、Hermes 等）间做条件延后托管，内置夜猫子作息注意力引擎、纯代码校验的 A2 审批卡与仅监听本机的网页控制塔。账单、家居、iPhone 快捷指令中继等垂直模块均可独立开关，模型与外部集成需按个人环境自行配置。",
+      "scope": "Submitted by the author. Reviewed bilingual README, architecture docs, 58-module directory, and offline sandbox test suite.",
+      "evidence": "open-source",
+      "source_urls": [
+        "https://github.com/kouyichi/siming/blob/53a450acdca280afa7f2a5bebb59294037c36c96/README.en.md",
+        "https://github.com/kouyichi/siming/blob/53a450acdca280afa7f2a5bebb59294037c36c96/docs/ARCHITECTURE.md"
+      ],
+      "section": "projects",
+      "checked_on": "2026-12-20",
       "scenario": "tools-reference"
     },
     {
