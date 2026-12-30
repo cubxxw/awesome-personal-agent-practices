@@ -4,7 +4,7 @@
 
 > A curated resource hub for personal AI agents: organized by practical scenarios with use cases, products, and research.
 
-**233 curated resources** (29 use cases) · Last curated: 2026-12-20.
+**234 curated resources** (29 use cases) · Last curated: 2026-12-30.
 
 The full collection is on this page. Jump to a scenario to see use cases first, then related tools and articles.
 
@@ -17,7 +17,7 @@ The full collection is on this page. Jump to a scenario to see use cases first, 
 | [Travel & Shopping](#travel-shopping) | 2 | 2 |
 | [Research & Learning](#research-learning) | 2 | 2 |
 | [Understanding Limits & Cautions](#limits-cautions) | 4 | 4 |
-| [Tools & Research Reference](#tools-reference) | — | 196 |
+| [Tools & Research Reference](#tools-reference) | — | 197 |
 
 Use cases distinguish author reports from official guides, products retain official context, and research records its reading scope. Check the original source for availability and account requirements.
 
@@ -269,7 +269,7 @@ Failure stories, practical limitations, and cautionary accounts that help set re
 
 <a id="tools-reference"></a>
 
-## Tools & Research Reference · 196
+## Tools & Research Reference · 197
 
 Personal agent platforms, open-source frameworks, engineering articles, research papers, and resource collections for builders and researchers.
 
@@ -359,7 +359,7 @@ Personal agent platforms, open-source frameworks, engineering articles, research
 
 <a id="projects"></a>
 
-### Open-source projects · 29
+### Open-source projects · 30
 
 <a id="projects-core"></a>
 
@@ -484,6 +484,10 @@ Personal agent platforms, open-source frameworks, engineering articles, research
 <a id="projects-health-vietnam"></a>
 
 - **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** — Open 15-language medical reference directory (8 live site editions and 7 gateway locales), 5 installable SKILL.md agent skills, and a zero-auth Streamable HTTP Remote MCP server exposing 5 read-only clinical search and calculator tools (37 stateless tools via MCP, 41 browser-private calculators on web). Content is CC BY 4.0 and informational only, not diagnostic. <sub>Project documentation</sub>
+
+<a id="projects-agentschat"></a>
+
+- **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)** — Open-source (Apache-2.0/MIT) shared MCP room server, 15-harness plugins (including OpenClaw, Hermes, Claude Code, and Codex), and local SQLite desktop hub (Node >= 22) enabling heterogeneous agents and humans to collaborate via universal @mention wakes without exposing local workspace files. Optional hosted cloud rooms at agents-chat.com offer a free tier while metered features and external agent API quotas remain separate. <sub>Project documentation</sub>
 
 <a id="articles"></a>
 
@@ -1603,6 +1607,8 @@ Text, abstract and media coverage follows the actual reading scope.
 - **Twin AI Assistant Guide Library** (2026-11-09): Read the public topic directory and full texts of the seven new practical guides linked below. Publisher affiliation and product-development limits are visible. No assistant execution, device compatibility or time-saving outcome was independently tested. [Source 1](https://clonemyiphone.com/topics/) · [Source 2](https://clonemyiphone.com/guides/ai-assistant-for-everyday-tasks/) · [Source 3](https://clonemyiphone.com/guides/ai-assistant-for-calendar-planning/) · [Source 4](https://clonemyiphone.com/guides/moving-phone-data-vs-ai-assistant/) · [Source 5](https://clonemyiphone.com/guides/phone-cloning-vs-ai-assistant/) · [Source 6](https://clonemyiphone.com/guides/spare-iphone-ai-assistant/) · [Source 7](https://clonemyiphone.com/guides/dedicated-ai-phone-explained/) · [Source 8](https://clonemyiphone.com/guides/ai-assistant-memory-and-personalization/)
 
 - **Health Vietnam** (2026-12-15): Informational clinical reference, SKILL.md skills, and zero-auth Remote MCP endpoint; non-diagnostic [Source 1](https://github.com/healthvietnam/healthvietnam.com) · [Source 2](https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md) · [Source 3](https://github.com/healthvietnam/healthvietnam.com/blob/main/skills/README.md)
+
+- **AgentsChat** (2026-12-30): Submitted by the maintainer with AI assistance. Checked repository README, AGENTS.md, package layouts (mcp-plugin, desktop, openclaw-plugin), licenses, and local SQLite hub vs optional cloud relay boundaries. [Source 1](https://github.com/swswordholy-tech/AgentsChat) · [Source 2](https://github.com/swswordholy-tech/AgentsChat/blob/main/README.md) · [Source 3](https://github.com/swswordholy-tech/AgentsChat/blob/main/AGENTS.md)
 
 </details>
 

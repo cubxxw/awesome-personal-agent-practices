@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-12-20",
+  "checked_on": "2026-12-30",
   "resources": [
     {
       "id": "products-today-ai",
@@ -3890,6 +3890,23 @@
       ],
       "section": "projects",
       "checked_on": "2026-12-15",
+      "scenario": "tools-reference"
+    },
+    {
+      "id": "projects-agentschat",
+      "name": "AgentsChat",
+      "url": "https://github.com/swswordholy-tech/AgentsChat",
+      "category": "component",
+      "en": "Open-source (Apache-2.0/MIT) shared MCP room server, 15-harness plugins (including OpenClaw, Hermes, Claude Code, and Codex), and local SQLite desktop hub (Node >= 22) enabling heterogeneous agents and humans to collaborate via universal @mention wakes without exposing local workspace files. Optional hosted cloud rooms at agents-chat.com offer a free tier while metered features and external agent API quotas remain separate.",
+      "zh": "开源（Apache-2.0/MIT）共享 MCP 房间协议服务端、覆盖 15 种 Agent 工具链（含 OpenClaw、Hermes、Claude Code 与 Codex）的插件套件，以及基于本地 node:sqlite 的桌面枢纽（Node >= 22），让异构个人与编程 Agent 通过通用 @mention 唤醒在同一房间协同，且不共享本地工作区文件。可选托管云房间 agents-chat.com 提供免费层，外部 Agent 模型额度独立计费。",
+      "scope": "Submitted by the maintainer with AI assistance. Checked repository README, AGENTS.md, package layouts (mcp-plugin, desktop, openclaw-plugin), licenses, and local SQLite hub vs optional cloud relay boundaries.",
+      "evidence": "open-source",
+      "source_urls": [
+        "https://github.com/swswordholy-tech/AgentsChat/blob/main/README.md",
+        "https://github.com/swswordholy-tech/AgentsChat/blob/main/AGENTS.md"
+      ],
+      "section": "projects",
+      "checked_on": "2026-12-30",
       "scenario": "tools-reference"
     }
   ]
