@@ -489,6 +489,23 @@
       "scenario": "tools-reference"
     },
     {
+      "id": "projects-lazymind",
+      "name": "LazyMind",
+      "url": "https://github.com/LazyAGI/LazyMind",
+      "category": "core",
+      "en": "Open-source desktop workspace for reusing knowledge, Skills, and multi-step workflows. You can inspect intermediate results and edit the final document. The Quick Start covers installation and model setup.",
+      "zh": "开源桌面工作台，支持复用知识、技能和多步骤工作流，可查看中间结果并编辑最终文档。快速开始包含安装与模型配置说明。",
+      "scope": "Submitted on behalf of LazyMind. Reviewed the public README and synthetic research synthesis example, including its documented retry and report edits. No independent runtime test.",
+      "evidence": "open-source",
+      "source_urls": [
+        "https://github.com/LazyAGI/LazyMind/blob/f37877d74377ac8a5ee95e95486793beda04b8f7/README.md",
+        "https://github.com/LazyAGI/LazyMind/blob/f37877d74377ac8a5ee95e95486793beda04b8f7/examples/research-synthesis/README.md"
+      ],
+      "section": "projects",
+      "checked_on": "2026-12-30",
+      "scenario": "tools-reference"
+    },
+    {
       "id": "projects-khoj",
       "name": "Khoj",
       "url": "https://github.com/khoj-ai/khoj",
