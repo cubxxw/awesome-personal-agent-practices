@@ -4,7 +4,7 @@
 
 > A curated resource hub for personal AI agents: organized by practical scenarios with use cases, products, and research.
 
-**234 curated resources** (29 use cases) · Last curated: 2026-12-30.
+**235 curated resources** (29 use cases) · Last curated: 2026-12-30.
 
 The full collection is on this page. Jump to a scenario to see use cases first, then related tools and articles.
 
@@ -17,7 +17,7 @@ The full collection is on this page. Jump to a scenario to see use cases first, 
 | [Travel & Shopping](#travel-shopping) | 2 | 2 |
 | [Research & Learning](#research-learning) | 2 | 2 |
 | [Understanding Limits & Cautions](#limits-cautions) | 4 | 4 |
-| [Tools & Research Reference](#tools-reference) | — | 197 |
+| [Tools & Research Reference](#tools-reference) | — | 198 |
 
 Use cases distinguish author reports from official guides, products retain official context, and research records its reading scope. Check the original source for availability and account requirements.
 
@@ -269,7 +269,7 @@ Failure stories, practical limitations, and cautionary accounts that help set re
 
 <a id="tools-reference"></a>
 
-## Tools & Research Reference · 197
+## Tools & Research Reference · 198
 
 Personal agent platforms, open-source frameworks, engineering articles, research papers, and resource collections for builders and researchers.
 
@@ -359,7 +359,7 @@ Personal agent platforms, open-source frameworks, engineering articles, research
 
 <a id="projects"></a>
 
-### Open-source projects · 30
+### Open-source projects · 31
 
 <a id="projects-core"></a>
 
@@ -412,6 +412,10 @@ Personal agent platforms, open-source frameworks, engineering articles, research
 <a id="projects-orkas"></a>
 
 - **[Orkas](https://github.com/Orkas-AI/Orkas)** — Local-first desktop app that coordinates agents around project files and tasks. In the official example, OfficeWorker cites handbook pages and flags conflicting versions. PptMaker then turns the verified policy into editable onboarding slides. Source builds require your own model provider or a compatible local endpoint. <sub>Project documentation</sub>
+
+<a id="projects-lazymind"></a>
+
+- **[LazyMind](https://github.com/LazyAGI/LazyMind)** — Open-source desktop workspace for reusing knowledge, Skills, and multi-step workflows. You can inspect intermediate results and edit the final document. The Quick Start covers installation and model setup. <sub>Project documentation</sub>
 
 <a id="projects-khoj"></a>
 
@@ -1261,6 +1265,8 @@ Text, abstract and media coverage follows the actual reading scope.
 - **Rowboat** (2026-10-07): Desktop work assistant and shared spaces [Source 1](https://github.com/rowboatlabs/rowboat) · [Source 2](https://github.com/rowboatlabs/rowboat/blob/main/README.md)
 
 - **Orkas** (2026-12-15): Submitted on behalf of Orkas. Reviewed the project README, source build requirements and official document workflow. No independent runtime test. [Source 1](https://github.com/Orkas-AI/Orkas) · [Source 2](https://github.com/Orkas-AI/Orkas/blob/737fd684ac385aede89d07434bf4c8a2c2ae0df1/README.md) · [Source 3](https://orkas.ai/use/chat-with-documents/)
+
+- **LazyMind** (2026-12-30): Submitted on behalf of LazyMind. Reviewed the public README and synthetic research synthesis example, including its documented retry and report edits. No independent runtime test. [Source 1](https://github.com/LazyAGI/LazyMind) · [Source 2](https://github.com/LazyAGI/LazyMind/blob/f37877d74377ac8a5ee95e95486793beda04b8f7/README.md) · [Source 3](https://github.com/LazyAGI/LazyMind/blob/f37877d74377ac8a5ee95e95486793beda04b8f7/examples/research-synthesis/README.md)
 
 - **Khoj** (2026-10-07): Knowledge-focused personal AI and research automation [Source 1](https://github.com/khoj-ai/khoj) · [Source 2](https://github.com/khoj-ai/khoj/blob/master/README.md)
 
