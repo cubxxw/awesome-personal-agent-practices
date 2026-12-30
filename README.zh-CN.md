@@ -4,7 +4,7 @@
 
 > 个人Agent资源聚合：按使用场景索引的用例、产品与研究材料。
 
-**231 条精选资源**（含 29 个用例） · 最近整理：2026-12-15。
+**232 条精选资源**（含 29 个用例） · 最近整理：2026-12-20。
 
 完整资源直接列在本页。按场景跳转，先看实际用例，再看相关工具与材料。
 
@@ -17,7 +17,7 @@
 | [旅行与购物](#travel-shopping) | 2 | 2 |
 | [研究与学习](#research-learning) | 2 | 2 |
 | [了解限制与边界](#limits-cautions) | 4 | 4 |
-| [工具与研究参考](#tools-reference) | — | 194 |
+| [工具与研究参考](#tools-reference) | — | 195 |
 
 用例区分作者自报和官方玩法，产品保留官方说明，研究注明读取范围。可用地区与接入条件以原站为准。
 
@@ -269,7 +269,7 @@
 
 <a id="tools-reference"></a>
 
-## 工具与研究参考 · 194
+## 工具与研究参考 · 195
 
 个人Agent平台、开源框架、工程文章、研究论文与资源集合，面向构建者与研究人员。
 
@@ -359,7 +359,7 @@
 
 <a id="projects"></a>
 
-### 开源项目 · 27
+### 开源项目 · 28
 
 <a id="projects-core"></a>
 
@@ -416,6 +416,10 @@
 <a id="projects-khoj"></a>
 
 - **[Khoj](https://github.com/khoj-ai/khoj)** — 可自托管的个人 AI，支持查询文档与网络、创建自定义 Agent，以及定期研究和通知。适合以个人知识为起点，文档问答能力本身不能证明外部操作可靠。 <sub>项目文档</sub>
+
+<a id="projects-siming"></a>
+
+- **[Siming (司命)](https://github.com/kouyichi/siming)** — 基于 Python 3.12 与 SQLite (WAL) 的本地优先个人助理后台与跨 Agent 任务续接系统。通过类型化只读探针与隔离 git worktree 在编码 Agent（Claude Code、Codex、OpenCode、Hermes 等）间做条件延后托管，内置夜猫子作息注意力引擎、纯代码校验的 A2 审批卡与仅监听本机的网页控制塔。账单、家居、iPhone 快捷指令中继等垂直模块均可独立开关，模型与外部集成需按个人环境自行配置。 <sub>项目文档</sub>
 
 <a id="projects-component"></a>
 
@@ -1251,6 +1255,8 @@
 - **Orkas** (2026-12-15): Submitted on behalf of Orkas. Reviewed the project README, source build requirements and official document workflow. No independent runtime test. [来源 1](https://github.com/Orkas-AI/Orkas) · [来源 2](https://github.com/Orkas-AI/Orkas/blob/737fd684ac385aede89d07434bf4c8a2c2ae0df1/README.md) · [来源 3](https://orkas.ai/use/chat-with-documents/)
 
 - **Khoj** (2026-10-07): Knowledge-focused personal AI and research automation [来源 1](https://github.com/khoj-ai/khoj) · [来源 2](https://github.com/khoj-ai/khoj/blob/master/README.md)
+
+- **Siming (司命)** (2026-12-20): Submitted by the author. Reviewed bilingual README, architecture docs, 58-module directory, and offline sandbox test suite. [来源 1](https://github.com/kouyichi/siming) · [来源 2](https://github.com/kouyichi/siming/blob/53a450acdca280afa7f2a5bebb59294037c36c96/README.en.md) · [来源 3](https://github.com/kouyichi/siming/blob/53a450acdca280afa7f2a5bebb59294037c36c96/docs/ARCHITECTURE.md)
 
 - **Mem0** (2026-10-07): Assistant memory component [来源 1](https://github.com/mem0ai/mem0) · [来源 2](https://github.com/mem0ai/mem0/blob/main/README.md)
 
